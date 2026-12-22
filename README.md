@@ -1,3 +1,14 @@
+## ⚠️ Repository Moved to XEHhq Organization
+
+This repository has been moved to the **XEHhq organization**.
+
+**New location:** https://github.com/XEHhq/quickShelf
+
+Please use the organization repository for all future work. This repository is kept for reference only.
+
+---
+
+
 # QuickShelf
 
 Lightweight, extensible terminal UI (TUI) framework and application container
